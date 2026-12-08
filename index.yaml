@@ -223946,6 +223946,16 @@ entries:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/schulportal-client-0.0.1/schulportal-client-0.0.1.tgz
     version: 0.0.1
   - apiVersion: v2
+    appVersion: sha-9dd8866
+    created: "2026-12-08T20:24:41.924712078Z"
+    description: Helm-Chart for schulportal-client
+    digest: 586b7e1511c6ce6605900fc31bae950037f932ddf39436b984569eaedce59b30
+    name: schulportal-client
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/schulportal-client-0.0.1-20261208-2022/schulportal-client-0.0.1-20261208-2022.tgz
+    version: 0.0.1-20261208-2022
+  - apiVersion: v2
     appVersion: sha-5027d64
     created: "2026-11-29T19:34:44.114881875Z"
     description: Helm-Chart for schulportal-client
@@ -294994,4 +295004,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-08T20:02:40.211383437Z"
+generated: "2026-12-08T20:24:41.965379687Z"
