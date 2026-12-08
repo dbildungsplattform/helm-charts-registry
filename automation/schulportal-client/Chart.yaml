@@ -1,6 +1,6 @@
 apiVersion: v2
-appVersion: sha-5027d64
+appVersion: spsh-4510
 description: Helm-Chart for schulportal-client
 name: schulportal-client
 type: application
-version: 0.0.1-20261129-1929
+version: 0.0.0-spsh-4510-20261208-1259
