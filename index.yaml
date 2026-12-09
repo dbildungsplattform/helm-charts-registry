@@ -58781,6 +58781,16 @@ entries:
     version: 0.0.0-spsh-4715-20261125-2001
   - apiVersion: v2
     appVersion: spsh-4713
+    created: "2026-12-09T13:41:51.04476957Z"
+    description: dBildungs-IAM-server
+    digest: 7f3c619e65d87085b3ff74ad5974b15f5de88e3cf6ee2f55624b88cc15b7b5aa
+    name: dbildungs-iam-server
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.0-spsh-4713-20261209-1339/dbildungs-iam-server-0.0.0-spsh-4713-20261209-1339.tgz
+    version: 0.0.0-spsh-4713-20261209-1339
+  - apiVersion: v2
+    appVersion: spsh-4713
     created: "2026-12-09T12:57:14.093529024Z"
     description: dBildungs-IAM-server
     digest: f8a6944c43e94b052a0651907c5bfb156bb45508324d20139a00eb74ec32f286
@@ -295434,4 +295444,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-09T13:26:44.485416554Z"
+generated: "2026-12-09T13:41:51.090337378Z"
