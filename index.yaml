@@ -28230,6 +28230,16 @@ entries:
     - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.1-20261209-1006/dbildungs-iam-server-0.0.1-20261209-1006.tgz
     version: 0.0.1-20261209-1006
   - apiVersion: v2
+    appVersion: sha-268949c
+    created: "2026-12-09T10:12:37.707106032Z"
+    description: dBildungs-IAM-server
+    digest: 03703a7005727a43b371648911bc476780bb9a20d0e0f0668df66dd453e3b796
+    name: dbildungs-iam-server
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.1-20261209-1006/dbildungs-iam-server-0.0.1-20261209-1006.tgz
+    version: 0.0.1-20261209-1006
+  - apiVersion: v2
     appVersion: sha-660270e
     created: "2026-12-09T07:16:23.089488275Z"
     description: dBildungs-IAM-server
@@ -224106,6 +224116,16 @@ entries:
     - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/schulportal-client-0.0.1-20261209-1006/schulportal-client-0.0.1-20261209-1006.tgz
     version: 0.0.1-20261209-1006
   - apiVersion: v2
+    appVersion: sha-5f83e47
+    created: "2026-12-09T10:12:38.009239359Z"
+    description: Helm-Chart for schulportal-client
+    digest: 5d716a25b72eb71364dadc4e8ea0553e117a5806d181957fdc4f1d1cce719c1a
+    name: schulportal-client
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/schulportal-client-0.0.1-20261209-1006/schulportal-client-0.0.1-20261209-1006.tgz
+    version: 0.0.1-20261209-1006
+  - apiVersion: v2
     appVersion: sha-3e24946
     created: "2026-12-08T21:04:40.423233424Z"
     description: Helm-Chart for schulportal-client
@@ -295274,4 +295294,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-09T10:09:02.584875683Z"
+generated: "2026-12-09T10:12:38.096672389Z"
