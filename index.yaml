@@ -28220,6 +28220,16 @@ entries:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.1/dbildungs-iam-server-0.0.1.tgz
     version: 0.0.1
   - apiVersion: v2
+    appVersion: sha-268949c
+    created: "2026-12-09T10:09:02.169340293Z"
+    description: dBildungs-IAM-server
+    digest: 025b542c346649cce6a6dd0d87faa7f1d3638bca8ac46a7bdf52aed6542980c9
+    name: dbildungs-iam-server
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.1-20261209-1006/dbildungs-iam-server-0.0.1-20261209-1006.tgz
+    version: 0.0.1-20261209-1006
+  - apiVersion: v2
     appVersion: sha-660270e
     created: "2026-12-09T07:16:23.089488275Z"
     description: dBildungs-IAM-server
@@ -224086,6 +224096,16 @@ entries:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/schulportal-client-0.0.1/schulportal-client-0.0.1.tgz
     version: 0.0.1
   - apiVersion: v2
+    appVersion: sha-5f83e47
+    created: "2026-12-09T10:09:02.533073378Z"
+    description: Helm-Chart for schulportal-client
+    digest: b641f7c7a4c7733e4a95e9af6527eb414d66ed828de174c792d4c4cefe0fb0ba
+    name: schulportal-client
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/schulportal-client-0.0.1-20261209-1006/schulportal-client-0.0.1-20261209-1006.tgz
+    version: 0.0.1-20261209-1006
+  - apiVersion: v2
     appVersion: sha-3e24946
     created: "2026-12-08T21:04:40.423233424Z"
     description: Helm-Chart for schulportal-client
@@ -295254,4 +295274,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-09T09:44:51.853442756Z"
+generated: "2026-12-09T10:09:02.584875683Z"
