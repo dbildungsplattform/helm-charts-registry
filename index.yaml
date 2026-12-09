@@ -58870,6 +58870,16 @@ entries:
     - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.0-spsh-4713-20261126-1254/dbildungs-iam-server-0.0.0-spsh-4713-20261126-1254.tgz
     version: 0.0.0-spsh-4713-20261126-1254
   - apiVersion: v2
+    appVersion: spsh-4703
+    created: "2026-12-09T13:45:32.694494555Z"
+    description: dBildungs-IAM-server
+    digest: b23f0c7de2e401aebf05bf06dcb9cb05abeb6d738d0e320c00478dea0c97ee35
+    name: dbildungs-iam-server
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.0-spsh-4703-20261209-1339/dbildungs-iam-server-0.0.0-spsh-4703-20261209-1339.tgz
+    version: 0.0.0-spsh-4703-20261209-1339
+  - apiVersion: v2
     appVersion: spsh-4681
     created: "2026-11-19T10:21:27.625125965Z"
     description: dBildungs-IAM-server
@@ -244747,6 +244757,16 @@ entries:
     version: 0.0.0-spsh-4713-20261126-0932
   - apiVersion: v2
     appVersion: spsh-4703
+    created: "2026-12-09T13:45:32.992056649Z"
+    description: Helm-Chart for schulportal-client
+    digest: a03afe237d65781ae86c5db304f1c957499f62fe60bacc3f743789f53ed6b844
+    name: schulportal-client
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/schulportal-client-0.0.0-spsh-4703-20261209-1340/schulportal-client-0.0.0-spsh-4703-20261209-1340.tgz
+    version: 0.0.0-spsh-4703-20261209-1340
+  - apiVersion: v2
+    appVersion: spsh-4703
     created: "2026-12-09T09:44:51.800002935Z"
     description: Helm-Chart for schulportal-client
     digest: fb6e2c5efe3431368c063ce2430cabdc53686074554eab0ef530d7ac7c9b0199
@@ -295444,4 +295464,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-09T13:41:51.090337378Z"
+generated: "2026-12-09T13:45:33.085123002Z"
