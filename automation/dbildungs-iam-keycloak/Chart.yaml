@@ -1,6 +1,6 @@
 apiVersion: v2
-appVersion: spsh-4680
+appVersion: sha-973fa51
 description: A Helm Chart for the dbildungs-iam-keycloak
 name: dbildungs-iam-keycloak
 type: application
-version: 0.0.0-spsh-4680-20261209-1345
+version: 0.0.1-20261210-0929
