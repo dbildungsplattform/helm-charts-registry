@@ -12313,6 +12313,16 @@ entries:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-keycloak-16.16.1/dbildungs-iam-keycloak-16.16.1.tgz
     version: 16.16.1
   - apiVersion: v2
+    appVersion: 1.32.1
+    created: "2026-12-10T09:58:24.18921218Z"
+    description: A Helm Chart for the dbildungs-iam-keycloak
+    digest: 99e0c848298072d3ba9d76b2498cc96894708ad447f7e70a8173f8c200887aca
+    name: dbildungs-iam-keycloak
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-keycloak-1.32.1/dbildungs-iam-keycloak-1.32.1.tgz
+    version: 1.32.1
+  - apiVersion: v2
     appVersion: 1.32.0
     created: "2026-11-26T08:05:58.048243014Z"
     description: A Helm Chart for the dbildungs-iam-keycloak
@@ -223116,6 +223126,16 @@ entries:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/schulportal-client-16.16.1/schulportal-client-16.16.1.tgz
     version: 16.16.1
   - apiVersion: v2
+    appVersion: 1.32.1
+    created: "2026-12-10T09:58:24.457341338Z"
+    description: Helm-Chart for schulportal-client
+    digest: e5b3bee1312c6637492768a5e49d38677318ff8c79d75347d65b2eb99f0eb810
+    name: schulportal-client
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/schulportal-client-1.32.1/schulportal-client-1.32.1.tgz
+    version: 1.32.1
+  - apiVersion: v2
     appVersion: 1.32.0
     created: "2026-11-26T08:08:48.537003878Z"
     description: Helm-Chart for schulportal-client
@@ -295634,4 +295654,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-10T09:46:24.772805248Z"
+generated: "2026-12-10T09:58:24.524688872Z"
