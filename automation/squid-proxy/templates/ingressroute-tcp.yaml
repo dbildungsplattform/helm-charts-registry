@@ -14,12 +14,10 @@ spec:
         - name: {{ include "squid-proxy.fullname" . }}
           port: {{ .Values.service.port }}
   {{- with .Values.ingressRouteTCP.tls }}
-  {{- if .enabled }}
   tls:
     passthrough: false
     {{- with .secretName }}
     secretName: {{ . }}
-    {{- end }}
   {{- end }}
   {{- end }}
 {{- end }}
