@@ -16,7 +16,7 @@ spec:
   {{- with .Values.ingressRouteTCP.tls }}
   {{- if .enabled }}
   tls:
-    passthrough: {{ .passthrough }}
+    passthrough: false
     {{- with .secretName }}
     secretName: {{ . }}
     {{- end }}

@@ -55,7 +55,6 @@ ingressRouteTCP:
     - websecure
   tls:
     enabled: true
-    passthrough: false
     secretName: squid-tls
 
 # Certificate creation is optional and requires cert-manager.
