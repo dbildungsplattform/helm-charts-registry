@@ -7,7 +7,7 @@ replicaCount: 1
 image:
   repository: ubuntu/squid
   pullPolicy: IfNotPresent
-  tag: edge
+  tag: 7.2-26.04_stable
 
 imagePullSecrets: []
 nameOverride: ""
