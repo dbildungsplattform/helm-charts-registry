@@ -295413,6 +295413,16 @@ entries:
   squid-proxy:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-14T11:34:15.636225607Z"
+    description: A Helm chart for Kubernetes
+    digest: 2232cf7cc885a4fe3ff90d2b2b1bd392a9e5312d12ed9cfa80eded73633188ce
+    name: squid-proxy
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/squid-proxy-0.0.0-dbp-2697-20261214-1131/squid-proxy-0.0.0-dbp-2697-20261214-1131.tgz
+    version: 0.0.0-dbp-2697-20261214-1131
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-12-14T11:30:54.589985602Z"
     description: A Helm chart for Kubernetes
     digest: 1487e4324e212174d1413992ec5dfa5352d6d527abe7dcbf2ad33a130533626a
@@ -296395,4 +296405,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-14T11:30:54.640288834Z"
+generated: "2026-12-14T11:34:15.680533637Z"
