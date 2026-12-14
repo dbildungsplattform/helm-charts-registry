@@ -295410,6 +295410,17 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/spsh-client-0.0.0-DBP-000-867a8c5d/spsh-client-0.0.0-DBP-000-867a8c5d.tgz
     version: 0.0.0-DBP-000-867a8c5d
+  squid-proxy:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-14T11:27:11.120954791Z"
+    description: A Helm chart for Kubernetes
+    digest: 312edd759feae04177758c90313208946c61453c52eed0a32bbb1c41c5caf8cc
+    name: squid-proxy
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/squid-proxy-0.0.0-dbp-2697-20261214-1123/squid-proxy-0.0.0-dbp-2697-20261214-1123.tgz
+    version: 0.0.0-dbp-2697-20261214-1123
   status:
   - apiVersion: v2
     appVersion: v2.5.3
@@ -296374,4 +296385,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-14T09:07:51.241047946Z"
+generated: "2026-12-14T11:27:11.176172774Z"
