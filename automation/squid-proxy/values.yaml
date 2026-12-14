@@ -40,7 +40,7 @@ proxy:
   realm: "Squid proxy"
   credentialRefreshInterval: "1 hour"
   allowedDestPorts:
-    - "443"
+    - 443
   allowedDestDomains:
     - ".example.com"
 
