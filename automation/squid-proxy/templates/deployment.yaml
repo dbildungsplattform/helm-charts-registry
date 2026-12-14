@@ -40,7 +40,7 @@ spec:
           imagePullPolicy: {{ .Values.image.pullPolicy }}
           ports:
             - name: squid
-              containerPort: {{ .Values.service.port }}
+              containerPort: 3128
               protocol: TCP
           volumeMounts:
             - name: squid-config
