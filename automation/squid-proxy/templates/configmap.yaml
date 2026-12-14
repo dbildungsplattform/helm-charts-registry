@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "squid-proxy.fullname" . }}
+  labels:
+    {{- include "squid-proxy.labels" . | nindent 4 }}
+data:
+  squid.conf: |-
+    pinger_enable off
+    auth_param basic program /usr/lib/squid/basic_ncsa_auth /etc/squid/htpasswd
+    auth_param basic realm {{ .Values.proxy.realm }}
+    auth_param basic credentialsttl {{ .Values.proxy.credentialRefreshInterval }}
+
+    acl dest_ports port {{ required "proxy.allowedDestPorts must contain at least one port" (join " " .Values.proxy.allowedDestPorts) }}
+    acl authenticated proxy_auth REQUIRED
+    acl CONNECT method CONNECT
+    acl dest_domain dstdomain {{ required "proxy.allowedDestDomains must contain at least one domain" (join " " .Values.proxy.allowedDestDomains) }}
+    http_access allow CONNECT authenticated dest_domain dest_ports
+
+    http_access deny all
+    http_port 3128
+    cache deny all

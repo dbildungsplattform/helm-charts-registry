@@ -1,0 +1,14 @@
+{{- if .Values.certificate.enabled }}
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: {{ include "squid-proxy.fullname" . }}
+  labels:
+    {{- include "squid-proxy.labels" . | nindent 4 }}
+spec:
+  dnsNames:
+    - {{ required "hostname is required when certificate creation is enabled" .Values.hostname | quote }}
+  issuerRef:
+    {{- toYaml .Values.certificate.issuerRef | nindent 4 }}
+  secretName: {{ .Values.certificate.secretName }}
+{{- end }}
