@@ -20,6 +20,5 @@ data:
     http_access deny all
     http_port 3128
     cache deny all
-    access_log stdio:/dev/stdout squid
-    cache_log /dev/stderr
+    access_log stdio:/dev/stdout
     logfile_rotate 0

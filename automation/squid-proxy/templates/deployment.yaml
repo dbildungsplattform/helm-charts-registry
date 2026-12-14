@@ -38,6 +38,10 @@ spec:
           {{- end }}
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
           imagePullPolicy: {{ .Values.image.pullPolicy }}
+          command: ["/usr/bin/pebble"]
+          args:
+            - "enter"
+            - "-v"
           ports:
             - name: squid
               containerPort: 3128

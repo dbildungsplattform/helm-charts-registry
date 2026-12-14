@@ -3,4 +3,4 @@ appVersion: 7.2-26.04_stable
 description: A Helm chart for Kubernetes
 name: squid-proxy
 type: application
-version: 0.0.0-dbp-2697-20261214-1220
+version: 0.0.0-dbp-2697-20261214-1330
