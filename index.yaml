@@ -245647,6 +245647,16 @@ entries:
     version: 0.0.0-spsh-4679-20261119-0921
   - apiVersion: v2
     appVersion: spsh-4671
+    created: "2026-12-15T06:16:34.490874185Z"
+    description: Helm-Chart for schulportal-client
+    digest: 81b0ceb12c0a9b00339fc20e99941797529aea384feb397335b72c777e8b6744
+    name: schulportal-client
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/schulportal-client-0.0.0-spsh-4671-20261215-0611/schulportal-client-0.0.0-spsh-4671-20261215-0611.tgz
+    version: 0.0.0-spsh-4671-20261215-0611
+  - apiVersion: v2
+    appVersion: spsh-4671
     created: "2026-12-10T15:53:58.312946121Z"
     description: Helm-Chart for schulportal-client
     digest: e682a3f84b4dcd4638826cda6e445e45524e52d5152207aed8bf1ad54ab93545
@@ -296605,4 +296615,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-15T06:14:29.325084485Z"
+generated: "2026-12-15T06:16:34.528764146Z"
