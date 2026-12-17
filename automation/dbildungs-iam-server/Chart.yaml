@@ -1,6 +1,6 @@
 apiVersion: v2
-appVersion: spsh-4585
+appVersion: spsh-4412
 description: dBildungs-IAM-server
 name: dbildungs-iam-server
 type: application
-version: 0.0.0-spsh-4585-20261216-1643
+version: 0.0.0-spsh-4412-20261217-0550
