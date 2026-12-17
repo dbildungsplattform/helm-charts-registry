@@ -637,9 +637,6 @@ etherpadlite:
     enabled: true
     annotations:
       cert-manager.io/cluster-issuer: "sc-cert-manager-clusterissuer-letsencrypt"
-      nginx.ingress.kubernetes.io/ssl-redirect: "true"
-      nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
-      nginx.ingress.kubernetes.io/proxy-body-size: "10M"
     hosts:
       - host: "etherpad.example.de"
         paths:
@@ -651,23 +648,6 @@ etherpadlite:
           - "etherpad.example.de"
   securityContext:
     privileged: false
-    allowPrivilegeEscalation: false
-    runAsNonRoot: true
-    runAsUser: 1000
-    runAsGroup: 1000
-    readOnlyRootFilesystem: true
-    capabilities:
-      drop:
-        - ALL
-    seccompProfile:
-      type: RuntimeDefault
-  podSecurityContext:
-    runAsNonRoot: true
-    runAsUser: 1000
-    runAsGroup: 1000
-    fsGroup: 1000
-    seccompProfile:
-      type: RuntimeDefault
   affinity: {}
   tolerations: []
   resources:
@@ -702,14 +682,6 @@ etherpad-postgresql:
   primary:
     containerSecurityContext:
       privileged: false
-      allowPrivilegeEscalation: false
-      runAsNonRoot: true
-      readOnlyRootFilesystem: true
-      capabilities:
-        drop:
-          - ALL
-      seccompProfile:
-        type: RuntimeDefault
     affinity: {}
     tolerations: []
     resources:
