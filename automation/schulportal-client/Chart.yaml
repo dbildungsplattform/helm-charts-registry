@@ -1,6 +1,6 @@
 apiVersion: v2
-appVersion: revert-721
+appVersion: sha-9381a32
 description: Helm-Chart for schulportal-client
 name: schulportal-client
 type: application
-version: 0.0.0-revert-721-20261218-1234
+version: 0.0.1-20261218-1318
