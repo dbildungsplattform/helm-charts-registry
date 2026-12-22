@@ -28300,6 +28300,16 @@ entries:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.1/dbildungs-iam-server-0.0.1.tgz
     version: 0.0.1
   - apiVersion: v2
+    appVersion: sha-61745e6
+    created: "2026-12-22T14:16:15.597209312Z"
+    description: dBildungs-IAM-server
+    digest: 03af233fcf4c004d338300fc10ce3ae504928d568deef55968e382ea4183dfdf
+    name: dbildungs-iam-server
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-server-0.0.1-20261222-1414/dbildungs-iam-server-0.0.1-20261222-1414.tgz
+    version: 0.0.1-20261222-1414
+  - apiVersion: v2
     appVersion: sha-99b2f4f
     created: "2026-12-16T12:52:16.36105665Z"
     description: dBildungs-IAM-server
@@ -297721,4 +297731,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-22T11:39:26.259071722Z"
+generated: "2026-12-22T14:16:15.642720358Z"
