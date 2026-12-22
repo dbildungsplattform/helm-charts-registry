@@ -223390,6 +223390,16 @@ entries:
     version: 0.0.0-dbp-0000-20251017-1306
   ionos-exporter:
   - apiVersion: v2
+    appVersion: 0.9.0
+    created: "2026-12-22T08:44:58.125854623Z"
+    description: A Helm chart for Kubernetes
+    digest: 7d1b90da23db2e018fcf15b1b335f4d86a07cebed29edfa25c3b42b20df78871
+    name: ionos-exporter
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/ionos-exporter-0.9.0/ionos-exporter-0.9.0.tgz
+    version: 0.9.0
+  - apiVersion: v2
     appVersion: 0.8.0
     created: "2026-11-02T13:36:17.485197914Z"
     description: A Helm chart for Kubernetes
@@ -297661,4 +297671,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-21T12:29:01.615376602Z"
+generated: "2026-12-22T08:44:58.159514881Z"
