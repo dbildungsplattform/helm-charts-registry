@@ -3,4 +3,4 @@ appVersion: spsh-4780
 description: Helm-Chart for schulportal-client
 name: schulportal-client
 type: application
-version: 0.0.0-spsh-4780-20261223-0946
+version: 0.0.0-spsh-4780-20261223-1301
