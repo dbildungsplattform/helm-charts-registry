@@ -15724,6 +15724,16 @@ entries:
     version: 0.0.0-spsh-489-20240312-1528
   - apiVersion: v2
     appVersion: spsh-4781
+    created: "2026-12-23T08:14:29.439607385Z"
+    description: A Helm Chart for the dbildungs-iam-keycloak
+    digest: 75e5ee5aef8f5f9416d41f6781d0a129b9062afe5931305b17207e652324d4c8
+    name: dbildungs-iam-keycloak
+    type: application
+    urls:
+    - https://github.com/dbildungsplattform/helm-charts-registry/releases/download/dbildungs-iam-keycloak-0.0.0-spsh-4781-20261223-0810/dbildungs-iam-keycloak-0.0.0-spsh-4781-20261223-0810.tgz
+    version: 0.0.0-spsh-4781-20261223-0810
+  - apiVersion: v2
+    appVersion: spsh-4781
     created: "2026-12-22T15:50:25.251875359Z"
     description: A Helm Chart for the dbildungs-iam-keycloak
     digest: 9436342931cd42d9d273c4d24bc2cdbc8bb3f019541abba950d32600ca19b7b7
@@ -297741,4 +297751,4 @@ entries:
     urls:
     - https://github.com/dBildungsplattform/helm-charts-registry/releases/download/wazuh-0.0.0-dbp-1363-20250325-1058/wazuh-0.0.0-dbp-1363-20250325-1058.tgz
     version: 0.0.0-dbp-1363-20250325-1058
-generated: "2026-12-22T15:50:25.313345001Z"
+generated: "2026-12-23T08:14:29.500677465Z"
